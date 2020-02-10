@@ -1,2 +1,2 @@
-## Test Location
+## Test Website
 [https://hack-brooklyn-test.firebaseapp.com/](https://hack-brooklyn-test.firebaseapp.com/)
